@@ -208,6 +208,6 @@ app.get('/src', (req, res) =>
     res.sendFile(path.join(__dirname, '../view-data.html'))
 );
 
-// const PORT = process.env.PORT || 3000;
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
+// const PORT = 3000;
 app.listen(PORT, () => console.log(`Server running: http://localhost:${PORT}/view-data`));
